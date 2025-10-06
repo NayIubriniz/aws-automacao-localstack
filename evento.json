@@ -1,0 +1,10 @@
+{
+  "Records": [
+    {
+      "s3": {
+        "bucket": { "name": "notas-fiscais-upload" },
+        "object": { "key": "notas_fiscais_2025.json" }
+      }
+    }
+  ]
+}

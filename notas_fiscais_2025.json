@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "id": "NF-001",
+      "cliente": "Joao Silva",
+      "valor": 1500.50,
+      "data_emissao": "2025-01-15"
+    },
+    {
+      "id": "NF-002",
+      "cliente": "Maria Oliveira",
+      "valor": 2300.00,
+      "data_emissao": "2025-01-20"
+    },
+    {
+      "id": "NF-003",
+      "cliente": "Carlos Pereira",
+      "valor": 980.75,
+      "data_emissao": "2025-01-25"
+    }
+  ]
+}
